@@ -1,0 +1,3 @@
+Welcome to the toaster wiki!
+
+This wiki is under construction...
