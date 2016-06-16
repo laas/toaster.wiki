@@ -7,13 +7,17 @@ To start the PDG ros node, run the following command on terminal -
 > rosrun pdg pdg
 
 On running this node, one can access following services -
-1. /pdg/manage_stream
+
+1. **/pdg/manage_stream**
 It enables to specify, at any moment, which sensors to use as raw input data. This makes the PDG component highly adaptable to the data needed for the current task and to the set of available sensors.
 Command to call this service
 >  rosservice call /pdg/manage_stream (and press tab to see request parameters)
 
- rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false,
+Set the parameters as per the sensors available 
+ 
+> rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false,
   toasterSimuHuman: false, pr2Robot: false, spencerRobot: false, toasterSimuRobot: false,
   toasterSimuObject: false}
 
-2. /pdg/get_loggers 
+
+2.** /pdg/get_loggers **
