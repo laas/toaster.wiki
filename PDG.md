@@ -22,11 +22,26 @@ Set the parameters as per the sensors in use
   toasterSimuObject: false}
 
 
-3. **/pdg/set_entity_pose**
+2. **/pdg/set_entity_pose**
 
 It is used to set the position of any entity. The request parameters id and type points to the id and type of concerned entity whose position is to be changed. ownerID (optional) is a valid parameter for entity type of objects or joints.
 
 > rosservice call /pdg/set_entity_pose "{id: '', ownerId: '', type: '', x: 0.0, y: 0.0, z: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}" 
+
+3. **/pdg/put_in_hand**
+
+This service has provision of adding an object in any agent's (robot or human) hand or joint. 
+
+> rosservice call /pdg/put_in_hand "objectId: ''
+agentId: ''
+jointName: ''" 
+
+4. **/pdg/remove_from_hand**
+
+It enables to remove object from agent's hand.
+
+> rosservice call /pdg/remove_from_hand "objectId: ''" 
+
 
 
 
