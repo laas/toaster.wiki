@@ -4,7 +4,30 @@
 To understand the environment, the robot needs not only to perceive it but also to reason on the relationships between the different elements and the evolution of the properties describing the world state. This understanding of what happens around it is key in order for the robot to take appropriate decisions according to the situation. TOASTER (Tracking Of Agents and Spatio-TEmporal Reasoning), is a generic multi-sensor **situation assessment** framework for **human-robot interaction** able to maintain a world state, generate symbolic facts, track human motion and maintain a belief state for the robot as well as an **estimate of the belief state of its human partners.** The framework consists in several components, each with its specific spatial and temporal reasoning.
 
 ## What will I find in this wiki?
+TOASTER is a framework composed by several ROS modules and based on C++ library: toaster-lib. The goal of TOASTER is to shrink the gap between sensors high-level data output and decision layer. This is done by combining the data concerning 3 entity types: human, robot and object.This wiki briefly illustrates the working of situation assessment framework, TOASTER for human-robot interaction. It throws light on purpose, topics and services of each component of Toaster. Then it describes how our database stores efficiently the generated data. 
 
 ## How to install TOASTER?
+**Install toaster-lib**
+To install toaster, you need first to install toaster-lib.
+To do so, go to your installation folder, and do :
+
+> git clone https://github.com/Greg8978/toaster-lib.git
+> cd toaster-lib
+> mkdir build
+> cd build
+> cmake ..
+
+Note: You may have to specify the boost headers directory, and you may want to specify the prefix for the install path. To do so, you can either use the gui with commane ccmake ... Press "t" key to toggle.
+Once you finished configuring, quit the cmake gui by generating the files. To do so, press "c" then "g" key.
+Alterntively you can directly specified this with command:
+
+cmake -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
+> make install
+
+After installing toaster-lib, you will need to add TOASTERLIB_DIR variable to your env:
+
+> export TOASTERLIB_DIR=MY_INSTALL_PREFIX
+
+Alternatively, you may want to put this variable into your .bashrc 
 
 This wiki is under construction...
