@@ -26,7 +26,9 @@ Note: You may have to specify the boost headers directory, and you may want to s
 Once you finished configuring, quit the cmake gui by generating the files. To do so, press "c" then "g" key.
 Alterntively you can directly specified this with command:
 
-> cmake -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
+> cmake 
+
+> -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
 
 > make install
 
