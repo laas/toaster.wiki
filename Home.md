@@ -13,9 +13,13 @@ To install toaster, you need first to install toaster-lib.
 To do so, go to your installation folder, and do :
 
 > git clone https://github.com/Greg8978/toaster-lib.git
+
 > cd toaster-lib
+
 > mkdir build
+
 > cd build
+
 > cmake ..
 
 Note: You may have to specify the boost headers directory, and you may want to specify the prefix for the install path. To do so, you can either use the gui with commane ccmake ... Press "t" key to toggle.
@@ -23,7 +27,9 @@ Once you finished configuring, quit the cmake gui by generating the files. To do
 Alterntively you can directly specified this with command:
 
 cmake -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
+
 > make install
+
 
 After installing toaster-lib, you will need to add TOASTERLIB_DIR variable to your env:
 
