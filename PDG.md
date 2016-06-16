@@ -14,7 +14,7 @@ Command to call this service
 
 >  rosservice call /pdg/manage_stream (and press tab to see request parameters)
 
-Set the parameters as per the sensors available 
+Set the parameters as per the sensors in use 
  
 > rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false,
   toasterSimuHuman: false, pr2Robot: false, spencerRobot: false, toasterSimuRobot: false,
