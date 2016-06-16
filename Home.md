@@ -52,5 +52,3 @@ You may need first to get catkin cmake_module. Then use the following commands :
 > cd ..
 
 > catkin_make
-
-This wiki is under construction...
