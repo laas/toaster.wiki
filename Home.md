@@ -8,6 +8,7 @@ TOASTER is a framework composed by several ROS modules and based on C++ library:
 
 ## How to install TOASTER?
 **Install toaster-lib**
+
 To install toaster, you need first to install toaster-lib.
 To do so, go to your installation folder, and do :
 
@@ -29,5 +30,16 @@ After installing toaster-lib, you will need to add TOASTERLIB_DIR variable to yo
 > export TOASTERLIB_DIR=MY_INSTALL_PREFIX
 
 Alternatively, you may want to put this variable into your .bashrc 
+
+**Install toaster**
+
+Once you installed toaster-lib, you will need to install toaster.
+To do so, go to your catkin workspace.
+You may need first to get catkin cmake_module. Then use the following commands :
+
+> cd src
+> git clone https://github.com/Greg8978/toaster.git
+> cd ..
+> catkin_make
 
 This wiki is under construction...
