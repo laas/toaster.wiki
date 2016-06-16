@@ -22,4 +22,4 @@ Set the parameters as per the sensors in use
   toasterSimuObject: false}
 
 
-2.**** /pdg/get_loggers ****
+2. ** /pdg/get_loggers **
