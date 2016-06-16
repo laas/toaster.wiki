@@ -9,6 +9,7 @@ To start the PDG ros node, run the following command on terminal -
 On running this node, one can access following services -
 
 1. **/pdg/manage_stream**
+
 It enables to specify, at any moment, which sensors to use as raw input data. This makes the PDG component highly adaptable to the data needed for the current task and to the set of available sensors.
 Command to call this service
 
@@ -21,4 +22,4 @@ Set the parameters as per the sensors in use
   toasterSimuObject: false}
 
 
-2.** /pdg/get_loggers **
+2.**** /pdg/get_loggers ****
