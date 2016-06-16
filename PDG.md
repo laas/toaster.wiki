@@ -22,7 +22,7 @@ Set the parameters as per the sensors in use
   toasterSimuObject: false}
 
 
-2. **/pdg/set_entity_pose**
+3. **/pdg/set_entity_pose**
 
 It is used to set the position of any entity. The request parameters id and type points to the id and type of concerned entity whose position is to be changed. ownerID (optional) is a valid parameter for entity type of objects or joints.
 
