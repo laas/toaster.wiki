@@ -44,7 +44,7 @@ To do so, go to your [catkin workspace](http://wiki.ros.org/catkin/Tutorials/cre
 You may need first to get catkin [cmake_module](http://wiki.ros.org/cmake_modules). Then use the following commands :
 
 ```shell
-> cd src
+> cd ${CATKIN_PATH}/src
 > git clone https://github.com/Greg8978/toaster.git
 > cd ..
 > catkin_make
