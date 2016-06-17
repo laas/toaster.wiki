@@ -43,7 +43,7 @@ Alternatively, you may want to put this variable into your .bashrc
 
 Once you installed toaster-lib, you will need to install toaster.
 To do so, go to your catkin workspace.
-You may need first to get catkin cmake_module[http://wiki.ros.org/cmake_modules] . Then use the following commands :
+You may need first to get catkin [cmake_module] (http://wiki.ros.org/cmake_modules) . Then use the following commands :
 
 > cd src
 
