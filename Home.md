@@ -4,7 +4,7 @@
 To understand the environment, the robot needs not only to perceive it but also to reason on the relationships between the different elements and the evolution of the properties describing the world state. This understanding of what happens around it is key in order for the robot to take appropriate decisions according to the situation. TOASTER (Tracking Of Agents and Spatio-TEmporal Reasoning), is a generic multi-sensor **situation assessment** framework for **human-robot interaction** able to maintain a world state, generate symbolic facts, track human motion and maintain a belief state for the robot as well as an **estimate of the belief state of its human partners.** The framework consists in several components, each with its specific spatial and temporal reasoning.
 
 ## What will I find in this wiki?
-TOASTER is a framework composed by several ROS modules and based on C++ library: toaster-lib. The goal of TOASTER is to shrink the gap between sensors high-level data output and decision layer. This is done by combining the data concerning 3 entity types: human, robot and object.This wiki briefly illustrates the working of situation assessment framework, TOASTER for human-robot interaction. It throws light on purpose, topics and services of each component of Toaster. Then it describes how our database stores efficiently the generated data. 
+TOASTER is a framework composed by several ROS modules and based on C++ library: `toaster-lib`. The goal of TOASTER is to shrink the gap between sensors high-level data output and decision layer. This is done by combining the data concerning 3 entity types: human, robot and object.This wiki briefly illustrates the working of situation assessment framework, TOASTER for human-robot interaction. It throws light on purpose, topics and services of each component of Toaster. Then it describes how our database stores efficiently the generated data. 
 
 ## How to install TOASTER?
 **Install toaster-lib**
@@ -29,7 +29,7 @@ _Alternatively you can directly specify this with the command:_
 > make install
 ```
 
-After installing toaster-lib, you will need to add TOASTERLIB_DIR variable to your env:
+After installing `toaster-lib`, you will need to add `TOASTERLIB_DIR` variable to your `env`:
 
 ```shell
 > export TOASTERLIB_DIR=MY_INSTALL_PREFIX
