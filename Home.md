@@ -22,9 +22,9 @@ To do so, go to your installation folder, and do :
 
 > cmake ..
 
-Note: You may have to specify the boost headers directory, and you may want to specify the prefix for the install path. To do so, you can either use the gui with the command ccmake ... Press "t" key to toggle.
-Once you finished configuring, quit the cmake gui by generating the files. To do so, press "c" then "g" key.
-Alternatively you can directly specify this with the command:
+_Note: You may have to specify the boost headers directory, and you may want to specify the prefix for the install path. To do so, you can either use the gui with the command ccmake ... Press "t" key to toggle._
+_Once you finished configuring, quit the cmake gui by generating the files. To do so, press "c" then "g" key._
+_Alternatively you can directly specify this with the command:_
 
 > cmake -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
 
