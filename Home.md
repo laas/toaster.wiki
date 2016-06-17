@@ -13,13 +13,9 @@ To install toaster, you need first to install toaster-lib.
 To do so, go to your installation folder, and do :
 
 > git clone https://github.com/Greg8978/toaster-lib.git
-
 > cd toaster-lib
-
 > mkdir build
-
 > cd build
-
 > cmake ..
 
 _Note: You may have to specify the boost headers directory, and you may want to specify the prefix for the install path. To do so, you can either use the gui with the command ccmake ... Press "t" key to toggle._
@@ -27,7 +23,6 @@ _Once you finished configuring, quit the cmake gui by generating the files. To d
 _Alternatively you can directly specify this with the command:_
 
 > cmake -DCMAKE_INSTALL_PREFIX=MY_INSTALL_PREFIX -DBoost_INCLUDE_DIR=MY_BOOST_INCLUDE_PATH/include ..
-
 > make install
 
 
@@ -44,9 +39,6 @@ To do so, go to your [catkin workspace](http://wiki.ros.org/catkin/Tutorials/cre
 You may need first to get catkin [cmake_module](http://wiki.ros.org/cmake_modules). Then use the following commands :
 
 > cd src
-
 > git clone https://github.com/Greg8978/toaster.git
-
 > cd ..
-
 > catkin_make
