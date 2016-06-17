@@ -48,4 +48,4 @@ cd src
 git clone https://github.com/Greg8978/toaster.git
 cd ..
 catkin_make
-```shell
+```
