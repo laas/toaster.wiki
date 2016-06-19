@@ -16,6 +16,7 @@ On running this node, one can access following services -
 It enables to specify, at any moment, which sensors to use as raw input data. This makes the PDG component highly adaptable to the data needed for the current task and to the set of available sensors.
 Command to call this service
 
+
 >  rosservice call /pdg/manage_stream (and press tab to see request parameters)
 
 Set the parameters as per the sensors in use 
