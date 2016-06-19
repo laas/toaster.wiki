@@ -8,7 +8,7 @@ TOASTER is a framework composed by several ROS modules and based on C++ library:
 
 ![](http://i.imgur.com/7DTlww0.png)
 
-If you can't find an answer here, you can open a new issue [here](https://github.com/Greg8978/toaster/issues), or ask your question at the mailing list [toaster-users@laas.fr](https://sympa.laas.fr/sympa/info/toaster-users) if you are a user and [toaster-dev@laas.fr](https://sympa.laas.fr/sympa/info/toaster-dev) if you are developing new features or wish to contribute to the TOASTER project.
+If you can't find an answer in this wiki, you can open a new issue [here](https://github.com/Greg8978/toaster/issues), or ask your question at the mailing list [toaster-users@laas.fr](https://sympa.laas.fr/sympa/info/toaster-users) if you are a user and [toaster-dev@laas.fr](https://sympa.laas.fr/sympa/info/toaster-dev) if you are developing new features or wish to contribute to the TOASTER project.
 
 ## How to install TOASTER?
 **Install toaster-lib**
