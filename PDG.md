@@ -6,7 +6,10 @@ However the set of inputs is easily extensible by adding a new sensor data reade
 
 ## How to use
 To start the PDG ros node, run the following command on terminal -
+
+```shell
 > rosrun pdg pdg
+```
 
 ## Services
 On running this node, one can access following services -
@@ -16,38 +19,45 @@ On running this node, one can access following services -
 It enables to specify, at any moment, which sensors to use as raw input data. This makes the PDG component highly adaptable to the data needed for the current task and to the set of available sensors.
 Command to call this service
 
+```shell
+>  rosservice call /pdg/manage_stream ...
+```
 
->  rosservice call /pdg/manage_stream (and press tab to see request parameters)
+**Notes:** _You can use tab for auto-completion to get the message format. _
 
 Set the parameters as per the sensors in use 
- 
+
+ ```shell
 > rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false,
   toasterSimuHuman: false, pr2Robot: false, spencerRobot: false, toasterSimuRobot: false,
   toasterSimuObject: false}
-
+```
 
 + **/pdg/set_entity_pose**
 
 It is used to set the position of any entity. The request parameters id and type points to the id and type of concerned entity whose position is to be changed. ownerID (optional) is a valid parameter for entity type of objects or joints.
 
+```shell
 > rosservice call /pdg/set_entity_pose "{id: '', ownerId: '', type: '', x: 0.0, y: 0.0, z: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}" 
+```
 
 + **/pdg/put_in_hand**
 
 This service has provision of adding an object in any agent's (robot or human) hand or joint. 
 
+```shell
 > rosservice call /pdg/put_in_hand "objectId: ''
 agentId: ''
 jointName: ''" 
+```
 
 + **/pdg/remove_from_hand**
 
 It enables to remove object from agent's hand.
 
+```shell
 > rosservice call /pdg/remove_from_hand "objectId: ''" 
-
-
-
+```
 
 
 
