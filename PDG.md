@@ -3,6 +3,9 @@ In a scenario of human-robot interaction, data concerning three entities (humans
 The current version already supports several inputs. For human tracking, TOASTER can get data from kinect-like and motion capture devices. Concerning objects, an object recognizer based on tags and stereo vision is supported. Finally, two different models of robots are directly functional in TOASTER.
 However the set of inputs is easily extensible by adding a new sensor data reader to the PDG module. Additionally, TOASTER can use HRI simulators. The robotic simulator MORSE and a built-in simulation component (toaster_simu) are supported as inputs for any type of entities (objects, humans or robots). These two simulators allow to quickly test TOASTER components and allow to have a partially simulated interaction. As an example, we can have a real human interacting with a simulated robot by using data obtained from a motion capture for the human in real world, and data from a simulator output for the robot pose.
 
+The following graph sum up the messages and services of PDG.
+
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2527/6319114/1.jpg)
 
 ## How to use
 To start the PDG ros node, run the following command on terminal -
@@ -10,6 +13,7 @@ To start the PDG ros node, run the following command on terminal -
 ```shell
 > rosrun pdg pdg
 ```
+
 
 ## Services
 On running this node, one can access following services -
