@@ -1,10 +1,26 @@
 # TOASTER WIKI
 
 ## What is TOASTER?
-To understand the environment, the robot needs not only to perceive it but also to reason on the relationships between the different elements and the evolution of the properties describing the world state. This understanding of what happens around it is key in order for the robot to take appropriate decisions according to the situation. TOASTER (Tracking Of Agents and Spatio-TEmporal Reasoning), is a generic multi-sensor **situation assessment** framework for **human-robot interaction** able to maintain a world state, generate symbolic facts, track human motion and maintain a belief state for the robot as well as an **estimate of the belief state of its human partners.** The framework consists in several components, each with its specific spatial and temporal reasoning.
+To understand the environment, the robot needs not only to perceive it but also to reason on the relationships between the different elements and the evolution of the properties describing the world state. This understanding of what happens around it is key in order for the robot to take appropriate decisions according to the situation. TOASTER (Tracking Of Agents and Spatio-TEmporal Reasoning), is a generic multi-sensor **situation assessment** framework for **human-robot interaction** able to maintain a world state, generate symbolic facts, track human motion and maintain a belief state for the robot as well as an **estimate of the belief state of its human partners.** The framework consists in several components, each with its specific spatial and temporal reasoning. 
+
+TOASTER is a framework composed by several ROS modules and based on C++ library: `toaster-lib`. The goal of TOASTER is to shrink the gap between sensors high-level data output and decision layer. This is done by combining the data concerning 3 entity types: human, robot and object.
 
 ## What will I find in this wiki?
-TOASTER is a framework composed by several ROS modules and based on C++ library: `toaster-lib`. The goal of TOASTER is to shrink the gap between sensors high-level data output and decision layer. This is done by combining the data concerning 3 entity types: human, robot and object.This wiki briefly illustrates the working of situation assessment framework, TOASTER for human-robot interaction. It throws light on purpose, topics and services of each component of Toaster. Then it describes how our database stores efficiently the generated data.
+This wiki contains a user manual for each component and a brief description.
+
+### Modules descriptions:
+[toaster_msg](https://github.com/Greg8978/toaster/wiki/toaster_msg)
+[toaster_simu](https://github.com/Greg8978/toaster/wiki/toaster_simu)
+[PDG](https://github.com/Greg8978/toaster/wiki/PDG)
+[area_manager](https://github.com/Greg8978/toaster/wiki/area_manager)
+[agent_monitor](https://github.com/Greg8978/toaster/wiki/agent_monitor)
+[belief_manager](https://github.com/Greg8978/toaster/wiki/belief_manager)
+[database_manager](https://github.com/Greg8978/toaster/wiki/database_manager)
+
+### Other
+[toaster-lib](https://github.com/Greg8978/toaster/wiki/toaster-lib)
+[FAQ](https://github.com/Greg8978/toaster/wiki/FAQ)
+
 
 ![](http://i.imgur.com/7DTlww0.png)
 
