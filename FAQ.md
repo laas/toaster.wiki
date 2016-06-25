@@ -13,7 +13,7 @@ This is an issue with the last version of rviz. A work around consist in install
 > catkin_make
 ```
 
-## When using `agent_monitor`, nothing happens.
+## When using agent_monitor, nothing happens.
 
 It may be due to boost conflict. See [this topic](http://answers.ros.org/question/173940/compiling-with-dynamic_reconfigure-server-code-leads-to-deadlock/) for details.
 
