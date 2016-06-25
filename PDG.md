@@ -1,3 +1,11 @@
+## How to use
+To start the PDG ros node, run the following command on terminal -
+
+```shell
+> rosrun pdg pdg
+```
+
+## Description
 In a scenario of human-robot interaction, data concerning three entities (humans, objects and robots) may come from various sensors with heterogeneous data-types. As we wish to keep the geometrical reasoning generic while having a flexible data-source system, we use a separate component **PDG (Perceived Data Gathering)** to collect the data from all the required sensors and publish them in a unique format usable by any other TOASTER component.
 
 The current version already supports several inputs. For human tracking, TOASTER can get data from kinect-like and motion capture devices. Concerning objects, an object recognizer based on tags and stereo vision is supported. Finally, two different models of robots are directly functional in TOASTER.
@@ -7,12 +15,7 @@ The following graph sum up the messages and services of PDG.
 
 ![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2527/6319114/1.jpg)
 
-## How to use
-To start the PDG ros node, run the following command on terminal -
 
-```shell
-> rosrun pdg pdg
-```
 
 
 ## Services
