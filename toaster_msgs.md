@@ -7,9 +7,9 @@ toaster_msgs includes uses one message type in defining another higher level of 
 
 This package also provides classes to help other modules to read the messages and to convert then into `toaster-lib` data structure.
 These class are `ToasterFactReader`, `ToasterObjectReader`, `ToasterHumanReader`, `ToasterRobotReader`. 
-% relationship between messages
 
 
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2528/6319118/1.jpg)
 
  
  
