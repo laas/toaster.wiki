@@ -9,7 +9,7 @@ TOASTER is a framework composed by several ROS modules and based on C++ library:
 This wiki contains a user manual for each component and a brief description.
 
 ### Modules descriptions:
-[toaster_msg](https://github.com/Greg8978/toaster/wiki/toaster_msg)
+[toaster_msgs](https://github.com/Greg8978/toaster/wiki/toaster_msgs)
 
 [toaster_simu](https://github.com/Greg8978/toaster/wiki/toaster_simu)
 
