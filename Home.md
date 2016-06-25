@@ -19,6 +19,8 @@ This wiki contains a user manual for each component and a brief description.
 
 [agent_monitor](https://github.com/Greg8978/toaster/wiki/agent_monitor)
 
+[move3d_facts](https://github.com/Greg8978/toaster/wiki/move3d_facts)
+
 [belief_manager](https://github.com/Greg8978/toaster/wiki/belief_manager)
 
 [database_manager](https://github.com/Greg8978/toaster/wiki/database_manager)
