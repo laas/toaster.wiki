@@ -67,7 +67,7 @@ rosservice call /toaster_simu/set_entity_keyboard "id: ''"
 
 
 
-## Limitations and improvement
+## Limitations and improvements
 The current version of toaster\_simu allows to quickly add or remove any kind of entity from the environment. However, as it is meant to be a tool for quick testing, it doesn't provide a simulation of perception as a simulator would do but directly add a "perceived" world state. Nevertheless, TOASTER is also compatible with inputs from the robotic open-source software MORSE.
 
 An other limitation is that an agent can be added with his joints, however for now, the joint position is not updated with the agent's one (see [issue 19](https://github.com/Greg8978/toaster/issues/19)).
