@@ -10,15 +10,22 @@ This wiki contains a user manual for each component and a brief description.
 
 ### Modules descriptions:
 [toaster_msg](https://github.com/Greg8978/toaster/wiki/toaster_msg)
+
 [toaster_simu](https://github.com/Greg8978/toaster/wiki/toaster_simu)
+
 [PDG](https://github.com/Greg8978/toaster/wiki/PDG)
+
 [area_manager](https://github.com/Greg8978/toaster/wiki/area_manager)
+
 [agent_monitor](https://github.com/Greg8978/toaster/wiki/agent_monitor)
+
 [belief_manager](https://github.com/Greg8978/toaster/wiki/belief_manager)
+
 [database_manager](https://github.com/Greg8978/toaster/wiki/database_manager)
 
 ### Other
 [toaster-lib](https://github.com/Greg8978/toaster/wiki/toaster-lib)
+
 [FAQ](https://github.com/Greg8978/toaster/wiki/FAQ)
 
 
