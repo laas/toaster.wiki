@@ -1,3 +1,12 @@
+## How to use
+To start the toaster_simu ros node, run the following command on terminal -
+
+```shell
+> rosrun toaster_simu toaster_simu
+```
+
+## Description
+
 `toaster_simu` is an inbuilt-simulation component of TOASTER which allows to add entities (objects, robots, humans and joints)
 and provides the desired environment to TOASTER for situation assessment.
 This makes possible to quickly set up an interaction environment in order to test new features or new modules without requiring any robotic device or any real environment.
