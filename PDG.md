@@ -38,7 +38,19 @@ Set the parameters as per the sensors in use
 It is used to set the position of any entity. The request parameters id and type points to the id and type of concerned entity whose position is to be changed. ownerID (optional) is a valid parameter for entity type of objects or joints.
 
 ```shell
-> rosservice call /pdg/set_entity_pose "{id: '', ownerId: '', type: '', x: 0.0, y: 0.0, z: 0.0, roll: 0.0, pitch: 0.0, yaw: 0.0}" 
+rosservice call /toaster\_simu/set\_entity\_pose "{id: '', 
+ ownerId: '', 
+ type: '', 
+ pose:
+  position:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 0.0"}"
 ```
 
 + **/pdg/put_in_hand**
