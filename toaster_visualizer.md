@@ -16,9 +16,13 @@ To understand the situation and visualize the internal processes, a visualizatio
 This visualization simplifies the debugging process and allows a faster setup of the framework parameters. This module is designed to create a simple 3d representation of toaster's physical elements in RVIZ.
 
 ## Implementation details
- explains the implementation of this module. To use rviz with TOASTER, follow the configuration instructions at \url{https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf}.
+To use rviz with TOASTER, follow the configuration instructions at https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf.The figure below, explains the implementation of this module.
 
 ## Inputs
 It uses the position of the entities published by the data gathering component and the areas published by the area manager component Toaster\_visualizer use informations taken form toaster\_msgs published on specifics ros topics to create markerArray.
 toaster\_msgs concerned: AreaList, ObjectList, HumanList
 topics concerned: /area\_manager/areaList, /pdg/objList, /pdg/humanList
+
+## Outputs
+It publishes markerArray on topics like /toaster\_visualizer/marker\_area, marker\_human, marker\_robot, marker\_motion and marker\_objects viewable with RVIZ as shown in Fig.~\ref{fig:simu} and Fig.~\ref{fig:spencer}. For more details, you can check https://github.com/Greg8978/toaster/blob/master/toaster\_visualizer/doc/toaster\_visualizer\_doc.pdf.
+
