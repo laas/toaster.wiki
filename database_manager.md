@@ -98,6 +98,9 @@ ownerId: ''"
 ```
 
 ## Examples
-As an example, if a Mug was on a table and the robot detects that the Mug is now in Bob's hand, it will remove the fact _Mug isOn Kithen\_Table_ from the belief tables of agents able to perceive the change, and add the event _Bob pickUp Mug _in the event table.
+As an example, if a Mug was on a table and the robot detects that the Mug is now in Bob's hand, it will remove the fact _Mug isOn Kitchen\_Table_ from the belief tables of agents able to perceive the change, and add the event _Bob pickUp Mug _in the event table.
 In memory table, we use as starting time the time when the agent noticed a property, and as ending time the moment when the agent detects a change in it.
 One of the application can be to understand when a human asks "Where is the mug that was on the table" by detecting in his memory table which mug she/he is talking about and looking in the current fact table where it currently is. In addition, the robot could even tell the related event that created the change: "It is now in the sink, Bob picked it up 5 minutes ago".
+
+## Future work and possible improvement
+This module is one of the last implementation of TOASTER. More tests should be done to ensure the database is able to answer fast enough to the requests.
