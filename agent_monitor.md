@@ -72,7 +72,7 @@ The `property` is `Distance`, the `propertyType` is `position`, the `subProperty
 This component of TOASTER reads the topics published by PDG and uses it as inputs to compute required facts.
 
 ## Outputs
-It publishes facts like IsMoving, IsMovingToward, IsLookingToward, Distance on topic /agent_monitor/factList.
+It publishes facts like `IsMoving`, `IsMovingToward`, `IsLookingToward`, Distance on topic `/agent_monitor/factList`.
 
 ## Services
 Main services of agent_monitor are :
