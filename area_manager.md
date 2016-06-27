@@ -13,7 +13,7 @@ We define an area as a bounded region in the environment with semantic meaning. 
 In the current implementation, an area is bi-dimensional (however the concept is still valid for tri-dimensional areas). Areas can be a polygon or a circle, static or dynamic. In TOASTER, areas have several parameters: `areaType`, `factType`, entityType`, owner`. The `areaType` defines the category of the area (such as room, escalator, television_area). As areas could be used for different situation, we use the `factType` to define what type of calculation needs to be done for entities inside the current area. This parameter is very linked to the semantic of the area. The `entityType` defines what kinds of entities are concerned by the area. Entities which are not in the category will be ignored. Finally, `owner` defines which entity "owns" this area. If set, the area is updated with the owner's position and orientation. For a clear relationship between pdg node with its topics, services and other nodes, refer to the figure below.
 
 
-
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2533/6319141/1.jpg)
 
 
 ## Facts computation
@@ -107,7 +107,9 @@ targetId: ''"
 \end{itemize}
 
 ## Examples
-As an example, it is possible to define a polygon in front of the robot (`myRobot`) to know if a human is in an interaction configuration. This area triggers some computation such as the human body orientation. It would have as set of parameters <`interaction, orientation, humans, myRobot`> and is updated with the position and orientation of `myRobot`. This example is illustrated by the green area of figure below. 
+As an example, it is possible to define a polygon in front of the robot (`myRobot`) to know if a human is in an interaction configuration. This area triggers some computation such as the human body orientation. It would have as set of parameters <`interaction, orientation, humans, myRobot`> and is updated with the position and orientation of `myRobot`. This example is illustrated by the pink area of figure below.
+
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/4369/6361819/1.jpg)
 
 ## Future work and possible improvement
 To improve this module, we should add 3d areas.
