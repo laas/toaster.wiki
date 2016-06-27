@@ -63,3 +63,14 @@ entityClass: ''"
 ```
 
 * **plot\_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. This service creates "fact.dat" file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
+
+```shell
+gnuplot> set yrange[-1:2]
+gnuplot>  plot "fact.dat" using 1:2 with lines
+```
+And you will see the plot of desired fact with time.
+**Shell command:**
+
+```shell
+rosservice call /database/plot\_facts "{subjectID: '', targetID: '', timeStart: '', timeEnd: '', reqFact: ''}"
+```
