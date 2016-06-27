@@ -25,3 +25,10 @@ As an example, the vector:
 `Subject = Bob_Right_Hand$, Property = IsMovingToward, Target = Red_Book, PropertyType = motion, Confidence = 0.8, time = 145571646570, FactObservability = 0.7`
  represents the fact that, at the given time, the hand (`Bob_Right_Hand`) of Bob is going toward a book (`Red_Book`) with a confidence of `0.8`. 
 The following sections describe spatial and temporal reasoning components that generate these kind of facts.
+
+
+## Facts computation
+
+The fact computation is detailed in the page of each module.
+To sum up, we give below a table which sums up where facts are computed.
+
