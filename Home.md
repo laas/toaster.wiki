@@ -8,6 +8,8 @@ TOASTER is a framework composed by several ROS modules and based on C++ library:
 ## What will I find in this wiki?
 This wiki contains a user manual for each component and a brief description.
 
+### Installation
+[instructions](https://github.com/Greg8978/toaster/wiki/Installation)
 ### Modules descriptions:
 [toaster_msgs](https://github.com/Greg8978/toaster/wiki/toaster_msgs)
 
