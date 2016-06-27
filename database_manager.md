@@ -39,3 +39,27 @@ agentTopic: false
 move3dTopic: false
 pdgTopic: false" 
 ```
+Set the _areaTopic, agentTopic, move3dTopic, pdgTopic _as per your requirement. Using command "ARE\_IN\_TABLE" with agent and facts, it checks if the given facts are present in agent's fact table. "SQL" command with the query in order request message, executes the SQL query in database and displays the results. The command "EMPTY" with type "AGENT" for a given agent removed that agent from ID table and other tables related to this agent. With "ALL" type, it does the same for all agents. Using command "PRINT" with type "AGENT" prints tables of the given agent, while type "ALL" prints all tables in database.
+
+* **get\_info** - This service helps to get data from any given table. With the combination of type as "FACT" and subType as "ALL", it displays all the facts in the given agent's table at current time and before that also. While subType "VALUE", shows value of the given fact for the specified agent at current time. The subType "CURRENT" gives all the current facts of the given agent while "OLD" displays older facts. Similarly, combination of "ALL" subType with type as "EVENT", "ONTOLOGY", "ID" and "PROPERTY" displays respective tables from database. While subtype "VALUE" with all possible type gives values from respective tables. The request message looks like this :
+
+**Shell command:**
+
+```shell
+rosservice call /database/get\_info "type: ''
+subType: ''
+agentId: ''
+reqFact: {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '',
+  subjectOwnerId: '', targetOwnerId: '', valueType: false, factObservability: 0.0,
+  doubleValue: 0.0, stringValue: '', confidence: 0.0, time: 0, timeStart: 0, timeEnd: 0}
+reqEvent: {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '',
+  subjectOwnerId: '', targetOwnerId: '', valueType: false, factObservability: 0.0,
+  doubleValue: 0.0, stringValue: '', confidence: 0.0, time: 0}
+id: 0
+idString: ''
+name: ''
+entityClass: ''" 
+
+```
+
+* **plot\_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. This service creates "fact.dat" file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
