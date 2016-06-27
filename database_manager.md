@@ -74,3 +74,22 @@ And you will see the plot of desired fact with time.
 ```shell
 rosservice call /database/plot\_facts "{subjectID: '', targetID: '', timeStart: '', timeEnd: '', reqFact: ''}"
 ```
+
+* **set\_info** - 
+** Shell command**
+```shell
+rosservice call /database/set\_info "add: false
+infoType: ''
+agentId: ''
+facts:
+- {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '', subjectOwnerId: '',
+  targetOwnerId: '', valueType: false, factObservability: 0.0, doubleValue: 0.0, stringValue: '',
+  confidence: 0.0, time: 0, timeStart: 0, timeEnd: 0}
+event: {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '',
+  subjectOwnerId: '', targetOwnerId: '', valueType: false, factObservability: 0.0,
+  doubleValue: 0.0, stringValue: '', confidence: 0.0, time: 0}
+id: ''
+name: ''
+type: ''
+ownerId: ''"
+```
