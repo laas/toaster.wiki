@@ -76,7 +76,8 @@ rosservice call /database/plot\_facts "{subjectID: '', targetID: '', timeStart: 
 ```
 
 * **set\_info** - 
-** Shell command**
+
+** Shell command **
 ```shell
 rosservice call /database/set\_info "add: false
 infoType: ''
