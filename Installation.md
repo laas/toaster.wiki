@@ -1,5 +1,5 @@
-## How to install TOASTER?
-**Install toaster-lib**
+# How to install TOASTER?
+## Install toaster-lib
 
 To install toaster, you need first to install toaster-lib.
 To do so, go to your installation folder, and do :
@@ -29,7 +29,7 @@ After installing `toaster-lib`, you will need to add `TOASTERLIB_DIR` variable t
 
 Alternatively, you may want to put this variable into your `.bashrc` 
 
-**Install toaster**
+## Install toaster
 
 Once you installed toaster-lib, you will need to install toaster.
 To do so, go to your [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace).
