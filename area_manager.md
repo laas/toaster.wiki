@@ -45,9 +45,9 @@ For polygonal areas, we use the boost library and the `within` function of the p
 
 
 ## Inputs
-area_manager takes outputs of PDG module i.e. orientation, positions and other properties of agents. 
+area_manager takes outputs of PDG module i.e. orientation, positions and other properties of entities. 
 ## Outputs
-It publishes facts like isInArea, isAt, AreaDensity on topic named /pdg/factList and areas on topic /pdg/areaList.
+It publishes facts like isInArea, isAt, AreaDensity on topic named `/area_manager/factList` and areas on topic /area_manager/areaList.
 
 ## Services
 Services provided by area_manager are :
