@@ -1,4 +1,8 @@
 
+## Description
+
+A fact is a symbolic representation of a truth concerning the environment. A fact is a vector composed of several fields such as:
+
 **Subject**: the entity on which the property applies (e.g.: `Red_Mug`, `Human1`, `Pr2`, `Human_Right_Hand`).
 
 **Property**: the property linked to the `Subject` (e.g.: `IsOn`, `IsFull`, `IsMoving`, `IsPointing`, `canSee`).
