@@ -13,7 +13,7 @@ This makes possible to quickly set up an interaction environment in order to tes
 
 The following figure gives an idea of the implementation of services and topics in toaster_simu.
 
-![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2526/6319112/1.jpg)
+![](https://github.com/Greg8978/toaster/blob/master/doc/LatexSource/img/toasterSimu.jpg)
 
 
 
