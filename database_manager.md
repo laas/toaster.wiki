@@ -48,7 +48,7 @@ Set the _areaTopic, agentTopic, move3dTopic, pdgTopic _as per your requirement. 
 **Shell command:**
 
 ```shell
-rosservice call /database/get\_info "type: ''
+rosservice call /database/get_info "type: ''
 subType: ''
 agentId: ''
 reqFact: {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '',
