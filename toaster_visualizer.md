@@ -26,7 +26,7 @@ toaster\_msgs concerned: AreaList, ObjectList, HumanList
 topics concerned: /area\_manager/areaList, /pdg/objList, /pdg/humanList
 
 ## Outputs
-It publishes markerArray on topics like /toaster\_visualizer/marker\_area, marker\_human, marker\_robot, marker\_motion and marker_objects viewable with RVIZ as shown in images below. For more details, you can check https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf.
+It publishes markerArray on topics like /toaster\_visualizer/marker\_area, marker\_human, marker\_robot, marker\_motion and marker_objects viewable with RVIZ as shown in images below.
 ![] (https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/3060/6323907/1.jpg)
 ![] (https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2018/6304910/10.jpg)
 ## Future work and possible improvement
