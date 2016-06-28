@@ -16,7 +16,7 @@ To understand the situation and visualize the internal processes, a visualizatio
 This visualization simplifies the debugging process and allows a faster setup of the framework parameters. This module is designed to create a simple 3d representation of toaster's physical elements in RVIZ.
 
 ## Implementation details
-To use rviz with TOASTER, follow the configuration instructions at https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf.The figure below, explains the implementation of this module.
+To use rviz with TOASTER, follow the configuration instructions at https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf. The figure below, explains the implementation of this module.
 
 ![] (https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2894/6321578/1.png)
 
