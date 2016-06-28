@@ -64,11 +64,11 @@ entityClass: ''"
 
 ```
 
-* **plot\_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. This service creates "fact.dat" file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
+* **plot\_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
 
 ```shell
 gnuplot> set yrange[-1:2]
-gnuplot>  plot "fact.dat" using 1:2 with lines
+gnuplot>  plot "path of plot_fact/fact_name.dat" using 1:2 with lines
 ```
 And you will see the plot of desired fact with time.
 
