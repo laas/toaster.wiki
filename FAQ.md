@@ -1,6 +1,14 @@
 # FAQ
 
+## I have some errors while compiling toaster, `* was not declared in this scope`
 
+Please update toaster-lib:
+```shell
+> cd myPath/toaster-lib
+> git pull
+> cd build
+> make install
+```
 
 ## I'm using indigo and the 3d models in rviz are white.
 
