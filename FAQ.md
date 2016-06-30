@@ -10,6 +10,8 @@ Please update toaster-lib:
 > make install
 ```
 
+If you still have errors, please send a mail to the mailing list toaster-users@laas.fr
+
 ## I'm using indigo and the 3d models in rviz are white.
 
 This is an issue with the last version of rviz. A work around consist in installing hydro version.
