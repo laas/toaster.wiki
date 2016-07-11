@@ -37,23 +37,25 @@ It publishes markerArray on topics like /toaster\_visualizer/marker\_area, marke
 To add a marker, you need to add the mesh of your object / agent in the corresponding repository.
 You will also need to add the name corresponding to this element in the xml file:
 
+
 **environment mesh**: [toaster_visualizer/mesh/toaster_environment](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_environment)
+
 **xml file**: [toaster_visualizer/src/list_object.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)
 The name of the object for the environment should be "env".
 
+
 **human mesh**: [toaster_visualizer/mesh/toaster_humans](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_humans)
+
 **xml file**: [toaster_visualizer/src/list_human.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)
 
 
-human joint: [toaster_visualizer/mesh/toaster_joints](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_joints)
-**xml file**: [toaster_visualizer/src/list_human_joints.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human_joints.xml)
+**robot**: [toaster_visualizer/mesh/toaster_robots](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_robots)
 
-
-robot: [toaster_visualizer/mesh/toaster_robots](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_robots)
 **xml file**: [toaster_visualizer/src/list_robot.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_robot.xml)
 
 
-object: [toaster_visualizer/mesh/toaster_objects](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_objects)
+**object**: [toaster_visualizer/mesh/toaster_objects](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_objects)
+
 **xml file**: [toaster_visualizer/src/list_obj.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_obj.xml)
 
 
