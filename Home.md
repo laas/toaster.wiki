@@ -23,8 +23,7 @@ This wiki contains a user manual for each component and a brief description.
 [database_manager](https://github.com/Greg8978/toaster/wiki/database_manager)  
 
 ### Other
-[toaster-lib](https://github.com/Greg8978/toaster/wiki/toaster-lib)
-
+[toaster-lib](https://github.com/Greg8978/toaster/wiki/toaster-lib)  
 [FAQ](https://github.com/Greg8978/toaster/wiki/FAQ)
 
 
