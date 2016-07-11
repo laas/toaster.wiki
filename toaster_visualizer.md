@@ -55,7 +55,6 @@ The name of the object for the environment should be "env".
 
 
 **object**: [toaster_visualizer/mesh/toaster_objects](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_objects)
-
 **xml file**: [toaster_visualizer/src/list_obj.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_obj.xml)
 
 
