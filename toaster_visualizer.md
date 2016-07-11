@@ -39,7 +39,7 @@ You will also need to add the name corresponding to this element in the xml file
 
 
 * **environment mesh**: [toaster_visualizer/mesh/toaster_environment](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_environment)  
-**xml file**: [toaster_visualizer/src/list_object.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)
+**xml file**: [toaster_visualizer/src/list_object.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)  
 The name of the object for the environment should be "env".
 
 
