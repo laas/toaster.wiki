@@ -38,21 +38,20 @@ To add a marker, you need to add the mesh of your object / agent in the correspo
 You will also need to add the name corresponding to this element in the xml file:
 
 
-* **environment mesh**: [toaster_visualizer/mesh/toaster_environment](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_environment)
-
+* **environment mesh**: [toaster_visualizer/mesh/toaster_environment](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_environment)  
 **xml file**: [toaster_visualizer/src/list_object.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)
 The name of the object for the environment should be "env".
 
 
-* **human mesh**: [toaster_visualizer/mesh/toaster_humans](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_humans)
+* **human mesh**: [toaster_visualizer/mesh/toaster_humans](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_humans)  
 **xml file**: [toaster_visualizer/src/list_human.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_human.xml)
 
 
-* **robot mesh**: [toaster_visualizer/mesh/toaster_robots](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_robots)
+* **robot mesh**: [toaster_visualizer/mesh/toaster_robots](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_robots)  
 **xml file**: [toaster_visualizer/src/list_robot.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_robot.xml)
 
 
-* **object mesh**: [toaster_visualizer/mesh/toaster_objects](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_objects)
+* **object mesh**: [toaster_visualizer/mesh/toaster_objects](https://github.com/Greg8978/toaster/tree/master/toaster_visualizer/mesh/toaster_objects)  
 **xml file**: [toaster_visualizer/src/list_obj.xml](https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/src/list_obj.xml)
 
 
