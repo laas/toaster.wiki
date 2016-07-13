@@ -1,7 +1,10 @@
 # FAQ
 
 
-## When installing toaster, I have an error: .
+## When compiling toaster, I have an error, SDL library missing:  
+
+If you have the error message: `Could NOT find SDL (missing: SDL_LIBRARY SDL_INCLUDE_DIR)`  
+it means you should install SDL library.
 
 toaster_simu is using SDL to position entity with the keyboard.
 Please install SDL to proceed.
