@@ -1,7 +1,7 @@
 # FAQ
 
 
-## When compiling toaster, I have an error, SDL library missing:  
+## When compiling toaster, I have an error: SDL library missing:  
 
 If you have the error message: `Could NOT find SDL (missing: SDL_LIBRARY SDL_INCLUDE_DIR)`  
 it means you should install SDL library.
