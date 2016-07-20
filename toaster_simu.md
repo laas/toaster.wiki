@@ -56,7 +56,7 @@ ownerId: ''"
 rosservice call /toaster_simu/set_entity_keyboard "id: ''"
 ```
 
-**set_entity_pose:** - enables you to set position of any existing entity. The three first parameters `id, ownerId, type` are strings meant to identify the entity whose position is to be changed. The last parameter is the pose in which we want to put the entity with the type `geometry\_msgs/Pose` from ros.
+**set_entity_pose:** - enables you to set position of any existing entity. The three first parameters `id, ownerId, type` are strings meant to identify the entity whose position is to be changed. The last parameter is the pose in which we want to put the entity with the type `geometry_msgs/Pose` from ros.
 
 **Shell command:**
 ```shell
