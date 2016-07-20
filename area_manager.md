@@ -52,7 +52,7 @@ It publishes facts like isInArea, isAt, AreaDensity on topic named `/area_manage
 ## Services
 Services provided by area_manager are :
 
-* **add_area**- In the current implementation, an area is bi-dimensional (however the concept is still valid for tri-dimensional areas). Areas can be a polygon or a circle, static or dynamic. In TOASTER, areas have several parameters: `areaType`, `factType`, `entityType`, `owner`. The `areaType` defines the category of the area (such as room, escalator, television_area). As areas could be used for different situation, we use the `factType` to define what type of calculation needs to be done for entities inside the current area. This parameter is very linked to the semantic of the area. The `entityType` defines what kinds of entities are concerned by the area. Entities which are not in the category will be ignored. Finally, `owner` defines which entity "owns" this area. If set, the area is updated with the owner's position and orientation. Concerning the id of the area, if an id is given, the area will have this id, replacing the previous area with the same id if any. When no `id` is specified (the default value 0 is given) the module will assign the area with the first available unsigned integer. The message format of the service looks like this:
+* **add_area** - In the current implementation, an area is bi-dimensional (however the concept is still valid for tri-dimensional areas). Areas can be a polygon or a circle, static or dynamic. In TOASTER, areas have several parameters: `areaType`, `factType`, `entityType`, `myOwner`. The `areaType` defines the category of the area (such as room, escalator, television_area). As areas could be used for different situation, we use the `factType` to define what type of calculation needs to be done for entities inside the current area. This parameter is very linked to the semantic of the area. The `entityType` defines what kinds of entities are concerned by the area. Entities which are not in the category will be ignored. Finally, `myOwner` defines which entity "owns" this area. If set, the area is updated with the owner's position and orientation. Concerning the id of the area, if an id is given, the area will have this id, replacing the previous area with the same id if any. When no `id` is specified (the default value 0 is given) the module will assign the area with the first available unsigned integer. If `isCircle` is true, the area will be determined according to the fields `center` and `ray`. Otherwise, it will depend on the `poly` field and the list of the points wished. The message format of the service looks like this:
 
 **Shell command:**
 
@@ -70,6 +70,7 @@ rosservice call /area_manager/add_area "myArea:
   poly:
     points:
     - {x: 0.0, y: 0.0, z: 0.0}
+    - {x: 0.0, y: 0.0, z: 0.0}
   insideEntities: [0]" 
 ```
   
@@ -82,7 +83,7 @@ rosservice call /area_manager/remove_area "id: 0"
 ```
 
 
-* **remove_all_area **- as the name suggests, service remove_all_areas removes all areas created for the situation assessment.
+* **remove_all_area** - As the name suggests, service remove_all_areas removes all areas created for the situation assessment.
 
 * **print_area** - This service take id of area and prints its details including its position, orientation, owner and list of entities inside this area. Similarly, the service print_all_areas prints details of all areas.
 
@@ -95,7 +96,7 @@ rosservice call /area_manager/get_relative_position "subjectId: ''
 targetId: ''"
 ```
 
-* **get_multiple_relative_position** - this service is used to get relative position of an object compared to an other from an agent point of view. It takes a string `agentSubjectId` of the agent from which we want the point of view, the string `objectSubjectId` giving the id of the object which we will use to describe the position of the object identified by the string `objectTargetId`.
+* **get_multiple_relative_position** - This service is used to get relative position of an object compared to an other from an agent point of view. It takes a string `agentSubjectId` of the agent from which we want the point of view, the string `objectSubjectId` giving the id of the object which we will use to describe the position of the object identified by the string `objectTargetId`.
 
 **Shell command:**
 
@@ -105,7 +106,7 @@ objectSubjectId: ''
 targetId: ''"
 ```
 
-* **publish_all_areas **- This service controls the publishing of areas on /area_manager/areaList topic. If this service is called, a parameter name publishingArea_ is negated. The node only publishes on areaList topic if this parameter is positive. By default, it is set to true.
+* **publish_all_areas** - This service controls the publishing of areas on /area_manager/areaList topic. If this service is called, a parameter name publishingArea_ is negated. The node only publishes on areaList topic if this parameter is positive. By default, it is set to true.
 
 
 ## Examples
