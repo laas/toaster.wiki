@@ -46,7 +46,7 @@ ownerId: ''"
 ```shell
 rosservice call /toaster_simu/remove_entity "id: ''
 type: ''
-ownerId: ''"}
+ownerId: ''"
 ```
 
 **set_entity_keyboard** - enables you to set any entity to keyboard mode so that it can be controlled by keyboard. It takes a sting with the id of the entity you want to control.
@@ -60,19 +60,19 @@ rosservice call /toaster_simu/set_entity_keyboard "id: ''"
 
 **Shell command:**
 ```shell
-\textit{ rosservice call /toaster\_simu/set\_entity\_pose "{id: '', 
+rosservice call /toaster_simu/set_entity_pose "{id: '',
  ownerId: '', 
  type: '', 
  pose:
-  position:
-    x: 0.0
-    y: 0.0
-    z: 0.0
+  {position:
+    {x: 0.0,
+    y: 0.0,
+    z: 0.0},
   orientation:
-    x: 0.0
-    y: 0.0
-    z: 0.0
-    w: 0.0"}" }
+    {x: 0.0,
+    y: 0.0,
+    z: 0.0,
+    w: 0.0}}}"
  ```
  
 
