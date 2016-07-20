@@ -83,9 +83,9 @@ rosservice call /area_manager/remove_area "id: 0"
 ```
 
 
-* **remove_all_area** - As the name suggests, service remove_all_areas removes all areas created for the situation assessment.
+* **remove_all_areas** - As the name suggests, service remove_all_areas removes all areas created for the situation assessment.
 
-* **print_area** - This service take id of area and prints its details including its position, orientation, owner and list of entities inside this area. Similarly, the service print_all_areas prints details of all areas.
+* **print_area** - This service takes id of area and prints its details including its position, orientation, owner and list of entities inside this area. Similarly, the service print_all_areas prints details of all areas.
 
 * **get_relative_position** - This service computes relative position of target with respect to subject and shows it in higher level terms like right, left, ahead, back etc, which are simple for human understanding. It takes string id of subject and target entity.
 
