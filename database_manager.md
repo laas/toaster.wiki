@@ -33,7 +33,7 @@ type: ''
 facts:
 - {property: '', propertyType: '', subProperty: '', subjectId: '', targetId: '', subjectOwnerId: '',
   targetOwnerId: '', valueType: false, factObservability: 0.0, doubleValue: 0.0, stringValue: '',
-  confidence: 0.0, time: 0, timeStart: 0, timeEnd: 0}
+  confidence: 0.0, time: 0, timeStart: 0, timeEnd: 0, fullTime: false}
 agent: ''
 order: ''
 areaTopic: false
