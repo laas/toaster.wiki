@@ -64,13 +64,18 @@ entityClass: ''"
 
 ```
 
-* **plot_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
+* **plot_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. Apart from this, you can also plot the fact from the time ros node started to the current time by setting fullTime parameter as True (you need not to explicity mention startTime and endTime then). This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
 
 ```shell
 gnuplot> set yrange[-1:2]
 gnuplot>  plot "path of plot_fact/fact_name.dat" using 1:2 with lines
 ```
-And you will see the plot of desired fact with time.
+And you will see the plot of desired fact with time. Also, multiple facts can be plotted in same graph by using following command in gnuplot. 
+```shell
+gnuplot> set yrange[-1:2]
+gnuplot> plot "path of plot_fact/fact_name1.dat" using 1:2 with lines, "path of plot_fact/fact_name2.dat" using 1:2 with lines 
+```
+
 
 **Shell command:**
 
