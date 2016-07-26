@@ -42,12 +42,12 @@ move3dTopic: false
 pdgTopic: false" 
 ```
 The different possibilities to call this service are:
-- command = ARE_IN_TABLE. It checks given facts are present in agent's fact table. You should also fill facts with the wanted facts to find and agent with the agent name in which table you want to look. The result will be a bool in boolAnswer.
-- command = SQL. It execute a sql command. The command should be fill in order and the result will be return in results (+boolAnswer will indicate if there was an error during sql command execution).
-- command = EMPTY. If type = ALL, it empties all the database. If type = AGENT, it empties the table of the agent given in agent. If type = PLANNING, it empties the planning table.
-- command = PRINT. It prints all the database if type = ALL and only an agent table if type = AGENT (with the agent name's given in agent).
-- command = SET_TOPICS. It sets the topic the database should listen to be filled (areaTopic, agentTopic, move3dTopic, pdgTopic variables).
-- command = RESET_TABLES. It reset the table with the new id list given in newIDList.
+- 'command' = ARE_IN_TABLE. It checks if given facts are present in an agent's fact table. You should fill 'facts' with the wanted facts to find and 'agent' with the agent's name in which table you want to look. The result will be a bool in 'boolAnswer'.
+- 'command' = SQL. It executes a sql command. The command should be filled in 'order' and the result will be return in 'results' (+'boolAnswer' will indicate if there was an error during sql command execution).
+- 'command' = EMPTY. If 'type' = ALL, it empties all the database. If 'type' = AGENT, it empties the table of the agent given in 'agent'. If 'type' = PLANNING, it empties the planning table.
+- 'command' = PRINT. It prints all the database if 'type' = ALL and only an agent table if 'type' = AGENT (with the agent name's given in 'agent').
+- 'command' = SET_TOPICS. It sets the topic the database should listen (to be filled  : areaTopic, agentTopic, move3dTopic, pdgTopic variables).
+- 'command' = RESET_TABLES. It reset the table with the new id list given in 'newIDList'.
 
 
 
@@ -72,12 +72,12 @@ entityClass: ''"
 
 ```
 The different possibilities to fill the service are:
-- type = FACT. This return a list of facts in resFactList. You can get all the facts of an agent (current + in memory) (subType = ALL, agent = agent name's). You can get all the current facts of an agent (subType = CURRENT, agent = agent name's). You can get all the facts in the memory of an agent (subType = OLD, agent = agent name's). You can get all the facts in the planning table (subType = PLANNING). And finally you can also get the value of a fact of a fact by giving it without value in reqFact (subType = VALUE, agent = agent name's in which table you want to look).
-- type = PROPERTY. This return a list of properties in resProperties. You can get all the properties (subType = ALL) or the value of a property by giving it without value in id (subType = VALUE).
-- type = AGENT. This return the list of all agents in resId.
-- type = ID. This return a list of ids in resId. You can get all the ids (subType = ALL) or the value of an id by giving its description in idString and name (subType = VALUE).
-- type = EVENT. This return a list of events in resEventList. You can get all the events (subType = ALL) or the value of an event by giving it without value in reqEvent (subType = VALUE).
-- type = ONTOLOGY. This return a list of ontologies in resOntology. You can get all the ontologies (subType = ALL), all the leaves (subType = LEAVE) or the value of an ontology by giving it without value in entityClass (subType = VALUE).
+- 'type' = FACT. This return a list of facts in 'resFactList'. You can get all the facts of an agent (current + in memory) ('subType' = ALL, 'agent' = agent's name). You can get all the current facts of an agent ('subType' = CURRENT, 'agent' = agent's name). You can get all the facts in the memory of an agent ('subType' = OLD, 'agent' = agent's name). You can get all the facts in the planning table ('subType' = PLANNING). And finally you can also get the value of a fact by giving it without value in 'reqFact' ('subType' = VALUE, 'agent' = agent's name in which table you want to look).
+- 'type' = PROPERTY. This return a list of properties in 'resProperties'. You can get all the properties ('subType' = ALL) or the description of a property by giving itin 'id' ('subType' = VALUE).
+- 'type' = AGENT. This return the list of all agents in 'resId'.
+- 'type' = ID. This return a list of ids in 'resId'. You can get all the ids ('subType' = ALL) or the value of an id by giving its description in 'idString' and 'name' ('subType' = VALUE).
+- 'type' = EVENT. This return a list of events in 'resEventList'. You can get all the events ('subType' = ALL) or the value of an event by giving it without value in 'reqEvent' ('subType' = VALUE).
+- 'type' = ONTOLOGY. This return a list of ontologies in 'resOntology'. You can get all the ontologies ('subType' = ALL), all the leaves ('subType' = LEAVE) or the value of an ontology by giving it without value in 'entityClass' ('subType' = VALUE).
 
 **plot_facts** This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. Apart from this, you can also plot the fact from the time ros node started to the current time by setting fullTime parameter as True (you need not to explicity mention startTime and endTime then). This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
 
@@ -119,10 +119,10 @@ type: ''
 ownerId: ''"
 ```
 You can:
-- infoType = EVENT. Add an event to the database (fill event).
-- infoType = RESET_PLANNING. Reset the planning table with a list of facts (in facts)
-- infoType = ENTITY. Add an entity to the database (fill id, ownerId, name, type).
-- infoType = FACT. Add a list of facts to the database (agentId = PLANNING if in the planning table or the agent name's, the facts should be in  facts)
+- 'infoType' = EVENT. Add an event to the database (fill 'event').
+- 'infoType' = RESET_PLANNING. Reset the planning table with a list of facts (in 'facts')
+- 'infoType' = ENTITY. Add an entity to the database (fill 'id', 'ownerId', 'name', 'type').
+- 'infoType' = FACT. Add a list of facts to the database ('agentId' = PLANNING if in the planning table or the agent's name, the facts should be in 'facts')
 
 ## Examples
 As an example, if a Mug was on a table and the robot detects that the Mug is now in Bob's hand, it will remove the fact _Mug isOn Kitchen_Table_ from the belief tables of agents able to perceive the change, and add the event _Bob pickUp Mug _in the event table.
