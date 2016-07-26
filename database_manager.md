@@ -23,9 +23,9 @@ The output of this component is a sql database with fact table and memory table 
 ## Services
 Services of database_manager allows you to add entity, facts and events in respective tables and view all the tables. Its services are described below : 
 
-* **execute** - This service enables users to access the data in tables in various ways by putting different commands.
+**execute** - This service enables users to access the data in tables in various ways by putting different commands.
 
-**Shell command:**
+* **Shell command:** -
 
 ```shell
  rosservice call /database/execute "command: ''
@@ -51,9 +51,9 @@ The different possibilities to call this service are:
 
 
 
-* **get\_info** - This service helps to get data from any given table. The request message looks like this :
+**get\_info**This service helps to get data from any given table. The request message looks like this :
 
-**Shell command:**
+* **Shell command:** -
 
 ```shell
 rosservice call /database/get_info "type: ''
@@ -79,7 +79,7 @@ The different possibilities to fill the service are:
 - type = EVENT. This return a list of events in resEventList. You can get all the events (subType = ALL) or the value of an event by giving it without value in reqEvent (subType = VALUE).
 - type = ONTOLOGY. This return a list of ontologies in resOntology. You can get all the ontologies (subType = ALL), all the leaves (subType = LEAVE) or the value of an ontology by giving it without value in entityClass (subType = VALUE).
 
-* **plot_facts** - This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. Apart from this, you can also plot the fact from the time ros node started to the current time by setting fullTime parameter as True (you need not to explicity mention startTime and endTime then). This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
+**plot_facts** This service is developed with the purpose of examining the functioning of TOASTER in real-time environment. It plots the given fact for the given subject and target entity in specified time window. Apart from this, you can also plot the fact from the time ros node started to the current time by setting fullTime parameter as True (you need not to explicity mention startTime and endTime then). This service creates "fact_name.dat" (eg. IsMoving.dat) file in plot_fact folder of database_manager. You can also see the path of file on the database_manager terminal. file in your home directory. To plot the graph install gnuplot and run "gnuplot" command on terminal. In gnuplot terminal, run following commands:
 
 ```shell
 gnuplot> set yrange[-1:2]
@@ -92,15 +92,15 @@ gnuplot> plot "path of plot_fact/fact_name1.dat" using 1:2 with lines, "path of 
 ```
 
 
-**Shell command:**
+* **Shell command:** -
 
 ```shell
 rosservice call /database/plot_facts "{subjectID: '', targetID: '', timeStart: '', timeEnd: '', reqFact: ''}"
 ```
 
-* **set\_info** - 
+**set\_info**
 
-**Shell command:**
+* **Shell command:** -
 
 ```shell
 rosservice call /database/set_info "add: false
