@@ -49,6 +49,8 @@ The different possibilities to call this service are:
 - command = SET_TOPICS. It sets the topic the database should listen to be filled (areaTopic, agentTopic, move3dTopic, pdgTopic variables).
 - command = RESET_TABLES. It reset the table with the new id list given in newIDList.
 
+
+
 * **get\_info** - This service helps to get data from any given table. The request message looks like this :
 
 **Shell command:**
