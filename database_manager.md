@@ -98,6 +98,16 @@ gnuplot> plot "path of plot_fact/fact_name1.dat" using 1:2 with lines, "path of 
 rosservice call /database/plot_facts "{subjectID: '', targetID: '', timeStart: '', timeEnd: '', reqFact: ''}"
 ```
 
+**load_save** By this service, you can load the existing database (to be mentioned in `fileName` parameter) from your file system to toaster's database. This can be helpful if you want to use resulting database of some previous simulations. Also, you can save the current toaster's database using this service by setting `toSave` parameter as true. And `fileName` takes the name by which you want to save this database along with location.
+
+* **Shell command:** -
+
+```shell
+rosservice call /database_manager/load_save "fileName: ''
+toSave: false" 
+```
+
+
 **set\_info**
 
 * **Shell command:** -
