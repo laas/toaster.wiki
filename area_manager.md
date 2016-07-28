@@ -52,7 +52,7 @@ It publishes facts like isInArea, isAt, AreaDensity on topic named `/area_manage
 ## Services
 Services provided by area_manager are :
 
-* **add_area** - In the current implementation, an area is bi-dimensional (however the concept is still valid for tri-dimensional areas). Areas can be a polygon or a circle, static or dynamic. In TOASTER, areas have several parameters: `areaType`, `factType`, `entityType`, `myOwner`. The `areaType` defines the category of the area (such as room, escalator, television_area). As areas could be used for different situation, we use the `factType` to define what type of calculation needs to be done for entities inside the current area. This parameter is very linked to the semantic of the area. The `entityType` defines what kinds of entities are concerned by the area. Entities which are not in the category will be ignored. Finally, `myOwner` defines which entity "owns" this area. If set, the area is updated with the owner's position and orientation. Concerning the id of the area, if an id is given, the area will have this id, replacing the previous area with the same id if any. When no `id` is specified (the default value 0 is given) the module will assign the area with the first available unsigned integer. If `isCircle` is true, the area will be determined according to the fields `center` and `ray`. Otherwise, it will depend on the `poly` field and the list of the points wished. The message format of the service looks like this:
+* **add_area** - In the current implementation, an area is 2.5D dimensions i.e 2D area + height.  Areas can be a polygonal (polygons with height) or a cylindrical (circle with height) , static or dynamic. In TOASTER, areas have several parameters: `areaType`, `factType`, `entityType`, `myOwner`. The `areaType` defines the category of the area (such as room, escalator, television_area). As areas could be used for different situation, we use the `factType` to define what type of calculation needs to be done for entities inside the current area. This parameter is very linked to the semantic of the area. The `entityType` defines what kinds of entities are concerned by the area. Entities which are not in the category will be ignored. `myOwner` defines which entity "owns" this area. And parameters `enterHysteresis` and `leaveHystereis` are to deal with the issue of hysteresis. You can set it as per your choice. Entity will be considered to be inside the area lets say cylinder with radius equal to `ray` only if it is inside the cylinder with radius `ray - enterHysteresis`. And once it enters the innermost cylinder, that entity would be added to list of insideEntities. Now, if entity steps out the cylinder with radius `ray + leaveHysteresis` , then only it would be considered as outside the area. Similar concept works for the polygonal areas. If set, the area is updated with the owner's position and orientation. Concerning the id of the area, if an id is given, the area will have this id, replacing the previous area with the same id if any. When no `id` is specified (the default value 0 is given) the module will assign the area with the first available unsigned integer. If `isCircle` is true, the area will be determined according to the fields `center` and `ray`. Otherwise, it will depend on the `poly` field and the list of the points wished. The message format of the service looks like this:
 
 **Shell command:**
 
@@ -67,11 +67,18 @@ rosservice call /area_manager/add_area "myArea:
   isCircle: false
   center: {x: 0.0, y: 0.0, z: 0.0}
   ray: 0.0
+  height: 0.0
   poly:
     points:
     - {x: 0.0, y: 0.0, z: 0.0}
-    - {x: 0.0, y: 0.0, z: 0.0}
-  insideEntities: [0]" 
+  zmin: 0.0
+  zmax: 0.0
+  enterHysteresis: 0.0
+  leaveHysteresis: 0.0
+  insideEntities_: [0]
+  upcomingEntities_: [0]
+  leavingEntities_: [0]" 
+
 ```
   
 * **remove_area** - Areas can be added and removed as per the requirements. This service is used to remove the area where input is the area's numeric id. This id is positive.
