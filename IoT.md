@@ -34,11 +34,6 @@ Here is an example of an iot_objects.xml configuration file with comments to exp
             <value object_value_name="color" operation="equals" object_value="PURPLE" fact_value="Purple" />
         </fact>
     </object>
-    <object id="/BBB_ADREAM_1/ETH_GW/PHG_TMP_00">
-        <fact name="Temperature">
-            <value object_value_name="data" operation="copy" />
-        </fact>
-    </object>
 </objects>
 ```
 
