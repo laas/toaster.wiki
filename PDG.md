@@ -78,4 +78,5 @@ It enables to remove object from agent's hand.
 
 ## Readers
 + **OM2MObjectReader**
+
 The OM2MObjectReader is responsible for reading the **/iot_updates** topic from the **iot_bridge**. You can find more informations about it at [this](https://github.com/Greg8978/toaster/wiki/IoT) page.
