@@ -3,7 +3,7 @@ You first need to ensure that PDG is reading the OM2M stream:
 ```shell
 > rosservice call /pdg/manage_stream "{om2mObject: true}"
 ```
-Or you can also load all the areas of the flat by executing:
+Or you can also load all the areas of the flat by executing (it will automatically read the OM2M stream):
 ```shell
 > cd ~/catkin_ws/src/toaster/tools/toaster_scripts/shell/MaRDi/
 > ./area_init2_iot.sh
