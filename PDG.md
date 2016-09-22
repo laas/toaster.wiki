@@ -35,9 +35,7 @@ Command to call this service
 Set the parameters as per the sensors in use 
 
  ```shell
-> rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false,
-  toasterSimuHuman: false, pr2Robot: false, spencerRobot: false, toasterSimuRobot: false,
-  toasterSimuObject: false}
+> rosservice call /pdg/manage_stream "{morseHuman: false, niutHuman: false, groupHuman: false, mocapHuman: false, adreamMocapHuman: false, toasterSimuHuman: false, pr2Robot: false, spencerRobot: false, toasterSimuRobot: false, toasterSimuObject: false, om2mObject: true}"
 ```
 
 + **/pdg/set_entity_pose**
@@ -78,5 +76,6 @@ It enables to remove object from agent's hand.
 > rosservice call /pdg/remove_from_hand "objectId: ''" 
 ```
 
-
-
+## Readers
++ **OM2MObjectReader**
+The OM2MObjectReader is responsible for reading the **/iot_updates** topic from the **iot_bridge**. You can find more informations about it at [this](https://github.com/Greg8978/toaster/wiki/IoT) page.
