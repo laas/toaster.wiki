@@ -3,6 +3,11 @@ You first need to ensure that PDG is reading the OM2M stream:
 ```shell
 > rosservice call /pdg/manage_stream "{om2mObject: true}"
 ```
+Or you can also load all the areas of the flat by executing:
+```shell
+> cd ~/catkin_ws/src/toaster/tools/toaster_scripts/shell/MaRDi/
+> ./area_init2_iot.sh
+```
 Now, PDG is listening for every message published in the **/iot_updates_with_coordinates** topic. This topic is filled by the **iot_to_pdg** node, part of the [iot_bridge](https://wiki.laas.fr/robots/hri/SoftComponents/iot_bridge) package.
 
 In order to determine which fact to deduce depending on the value received by OM2M, you need to define some rules in the [iot_objects.xml](https://github.com/Greg8978/toaster/blob/master/pdg/params/iot_objects.xml) configuration file.
