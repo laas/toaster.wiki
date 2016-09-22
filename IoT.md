@@ -42,7 +42,12 @@ So, now, you can see the OM2M objects appearing in the **/pdg/objectList** topic
 ```shell
 > rostopic echo /pdg/objectList
 ```
+In the objects list, you can see the current value of each object in the "value" field of the message.
 ```shell
 > rostopic echo /pdg/factList
 ```
+The values of the facts coming from OM2M devices are by convention strings, but they may be digits.
+
+***
+
 If you need more information about how to use the **iot_bridge** package visit [this](https://redmine.laas.fr/projects/adream-iot/wiki/Open_services_iot_bridge_doc) page.
