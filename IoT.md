@@ -46,7 +46,7 @@ In the objects list, you can see the current value of each object in the "value"
 ```shell
 > rostopic echo /pdg/factList
 ```
-The values of the facts coming from OM2M devices are by convention strings, but they may be digits.
+The values of the facts coming from OM2M devices are by convention represented as strings, but they may contain digits.
 
 ***
 
