@@ -79,4 +79,4 @@ It enables to remove object from agent's hand.
 ## Readers
 + **OM2MObjectReader**
 
-The OM2MObjectReader is responsible for reading the **/iot_updates_with_coordinates** topic from the **iot_bridge**. You can find more informations about it at [this](https://github.com/Greg8978/toaster/wiki/IoT) page.
+The OM2MObjectReader is responsible for reading the **/iot_updates_with_coordinates** topic from the **iot_bridge**. You can find further information at [this](https://github.com/Greg8978/toaster/wiki/IoT) page.
