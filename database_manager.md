@@ -42,7 +42,7 @@ move3dTopic: false
 pdgTopic: false" 
 ```
 The different possibilities to call this service are:
-- 'command' = ARE_IN_TABLE. It checks if given facts are present in an agent's fact table. You should fill 'facts' with the wanted facts to find and 'agent' with the agent's name in which table you want to look. The result will be a bool in 'boolAnswer'.
+- 'command' = ARE_IN_TABLE. It checks if given facts are present in an agent's fact table. You should fill 'facts' with the wanted facts to find and 'agent' with the agent's name in which table you want to look. The result will be a bool in 'boolAnswer'. If you add 'type=INDIV', the database will return a list of string containing either true or false: it represents if each fact is in the table or not.
 - 'command' = SQL. It executes a sql command. The command should be filled in 'order' and the result will be return in 'results' (+'boolAnswer' will indicate if there was an error during sql command execution).
 - 'command' = EMPTY. If 'type' = ALL, it empties all the database. If 'type' = AGENT, it empties the table of the agent given in 'agent'. If 'type' = PLANNING, it empties the planning table.
 - 'command' = PRINT. It prints all the database if 'type' = ALL and only an agent table if 'type' = AGENT (with the agent name's given in 'agent').
