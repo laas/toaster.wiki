@@ -72,7 +72,7 @@ You may need first to get catkin [cmake_module](http://wiki.ros.org/cmake_module
 
 ```shell
 > cd ${CATKIN_PATH}/src
-> git clone https://github.com/Greg8978/toaster.git
+> git clone https://github.com/laas/toaster.git
 > cd ..
 > catkin_make
 ```
