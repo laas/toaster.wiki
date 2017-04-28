@@ -40,7 +40,7 @@ To install toaster, you need first to install toaster-lib.
 To do so, go to your installation folder, and do :
 
 ```shell
-> git clone https://github.com/laas/toaster.git
+> git clone https://github.com/laas/toaster-lib.git
 > cd toaster-lib
 > mkdir build
 > cd build
