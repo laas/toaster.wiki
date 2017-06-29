@@ -28,9 +28,9 @@ topics concerned: /area\_manager/areaList, /pdg/objList, /pdg/humanList
 ## Outputs
 It publishes markerArray on topics like /toaster\_visualizer/marker\_area, marker\_human, marker\_robot, marker\_motion and marker_objects viewable with RVIZ as shown in images below.
 
-![] (https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/3060/6323907/1.jpg)
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/3060/6323907/1.jpg)
 
-![] (https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2018/6304910/10.jpg)
+![](https://writelatex.s3.amazonaws.com/rztjkrqdrypx/uploads/2018/6304910/10.jpg)
 
 ## Adding markers
 
