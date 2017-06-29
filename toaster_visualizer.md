@@ -18,7 +18,7 @@ This visualization simplifies the debugging process and allows a faster setup of
 ## Implementation details
 To use rviz with TOASTER, follow the configuration instructions at https://github.com/Greg8978/toaster/blob/master/toaster_visualizer/doc/toaster_visualizer_doc.pdf. The figure below, explains the implementation of this module.
 
-![] (https://github.com/Greg8978/toaster/blob/master/doc/LatexSource/img/visualizer.jpg)
+![](https://github.com/Greg8978/toaster/blob/master/doc/LatexSource/img/visualizer.jpg)
 
 ## Inputs
 It uses the position of the entities published by the data gathering component and the areas published by the area manager component Toaster\_visualizer use informations taken form toaster\_msgs published on specifics ros topics to create markerArray.
