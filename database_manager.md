@@ -12,7 +12,7 @@ When facts are received, the time of detection is present in one of their variab
 ## Implementation details
 This module continuously reads facts from PDG, area_manager, agent_monitor and move3d_facts. All these facts are updated in the robot's belief state. Once the robot belief state is updated, it updates the other agent's belief state by the idea of conceptual perspective taking. Figure below explains its implementation :
  
-![] (https://github.com/Greg8978/toaster/blob/master/doc/LatexSource/img/database.jpg)
+![](https://github.com/Greg8978/toaster/blob/master/doc/LatexSource/img/database.jpg)
 
 ## Inputs
 To maintain robot's own belief state, the information produced by perception, geometrical reasoning and inferences are collected by the database management module. Facts computed from area_manager, agent_monitor and move3d_facts are stored in this module. 
