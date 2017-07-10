@@ -53,3 +53,8 @@ Two solutions are possible: use toaster-hydro branch of toaster or go in `toaste
 ParamServer_t monitoring_dyn_param_srv;
 monitoring_dyn_param_srv.setCallback(boost::bind(&dynParamCallback, _1, _2));
 ```
+
+## rosrun pdg pdg does not work (or other toaster nodes)
+
+Verify that you exported $TOASTERLIB_DIR. Each time you login into new session you need to do this. For permanent solution just add export TOASTERLIB_DIR=your_install_prefix to .bashrc file. 
+If you still encounter troubles, then go to catkin_ws/build and delete CMakeCache files and rebuild your project (catkin_make).
