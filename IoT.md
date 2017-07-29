@@ -55,4 +55,4 @@ The values of the facts coming from OM2M devices are by convention represented a
 
 ***
 
-If you need more information about how to use the **iot_bridge** package visit [this](https://redmine.laas.fr/projects/adream-iot/wiki/Open_services_iot_bridge_doc) page.
+If you need more information about how to use the **iot_bridge** package visit [this](https://redmine.laas.fr/projects/adream-iot/wiki/ROS_iot_bridge_review) page.
