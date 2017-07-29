@@ -8,7 +8,7 @@ You may also launch a script to read the OM2M stream and create some area (made 
 > cd ~/catkin_ws/src/toaster/tools/toaster_scripts/shell/MaRDi/
 > ./area_init2_iot.sh
 ```
-Now, PDG is listening for every message published in the **/iot_updates_with_coordinates** topic. This topic is filled by the **iot_to_pdg** node, part of the [iot_bridge](https://wiki.laas.fr/robots/hri/SoftComponents/iot_bridge) package.
+Now, PDG is listening for every message published in the **/iot2pdg_updates** topic. This topic is filled by the **action** and **updates** nodes, part of the [iot_bridge](https://wiki.laas.fr/robots/hri/SoftComponents/iot_bridge) package.
 
 If you wish to add an IOT object or to modify the facts generation of an existing object, to determine which fact to deduce depending on the value received by OM2M, you need to define some rules in the [iot_objects.xml](https://github.com/Greg8978/toaster/blob/master/pdg/params/iot_objects.xml) configuration file.
 
